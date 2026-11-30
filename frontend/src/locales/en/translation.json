@@ -1,0 +1,245 @@
+{
+  "projects": {
+    "AutoCustoms": {
+      "title": "AutoCustoms"
+    },
+    "Portifolio": {
+      "title": "Portfolio"
+    },
+    "G-agro": {
+      "title": "G-AGRO"
+    },
+    "BasicoBemFeito": {
+      "title": "Básico Bem Feito"
+    },
+    "Optima": {
+      "title": "Optima"
+    },
+    "Ajunta": {
+      "title": "Ajunta"
+    },
+    "Voogle": {
+      "title": "Voogle"
+    }
+  },
+  "site": {
+    "skip": "Skip to content",
+    "nav": {
+      "sections": "Sections",
+      "projects": "Projects",
+      "exp": "Experience",
+      "about": "About",
+      "contact": "Contact",
+      "lang": "Switch language to Portuguese",
+      "home": "Felipe Pereira, back to top"
+    },
+    "hero": {
+      "meta": "Portfolio — 2026",
+      "place": "Belo Horizonte · Brazil",
+      "role": "Full stack developer.",
+      "lead": "Interfaces that hit hard and systems that hold up. React, TypeScript, Node, Java, Python and AI — from the front end to the database.",
+      "play": "Hit play",
+      "playing": "Playing — press to stop",
+      "bpm": "120 BPM · beat made in your browser",
+      "playLabel": "Play the beat",
+      "pauseLabel": "Pause the beat"
+    },
+    "marquee": {
+      "stack": "React ✕ TypeScript ✕ Next.js ✕ Node.js ✕ Java ✕ Spring Boot ✕ Python ✕ FastAPI ✕ LangChain ✕ PostgreSQL ✕ Docker ✕",
+      "areas": "Full stack ✕ Frontend ✕ Backend ✕ Databases ✕ Artificial intelligence ✕ Automation ✕",
+      "archive": "Awards ✕ Certificates ✕ Papers ✕"
+    },
+    "projects": {
+      "title": "Projects",
+      "count": "{{count}} projects",
+      "view": "View mode",
+      "list": "Show as list",
+      "grid": "Show as grid",
+      "done": "Done",
+      "wip": "In progress",
+      "soon": "Demo coming soon",
+      "watch": "Watch demo",
+      "github": "View on GitHub",
+      "site": "Open the site",
+      "screen": "Screenshot of {{name}}",
+      "video": "{{name}} demo",
+      "close": "Close video",
+      "items": {
+        "autocustoms": {
+          "kind": "B2B2C platform",
+          "desc": "A platform that connects car owners with the right repair shops and gives shops a modular management system: bookings, service orders, inventory, finance, loyalty and metrics for better decisions. It has a web version, a Flutter mobile app, Go microservices with GraphQL and an AI assistant with RAG, all running on AWS."
+        },
+        "voogle": {
+          "kind": "Landing page",
+          "desc": "A custom landing page built to capture leads for a client. Responsive design, clear navigation and optimized performance that take visitors straight to the call to action."
+        },
+        "gagro": {
+          "kind": "Web app",
+          "desc": "A system for agribusiness owners and managers: farms, supplies, planting, harvest and costs per season in one dashboard, to spot bottlenecks and measure profitability."
+        },
+        "optima": {
+          "kind": "Business management",
+          "desc": "Sales, purchasing, inventory and finance in one place, from the order to the profit margin, with customizable dashboards and reports."
+        },
+        "bbf": {
+          "kind": "Website",
+          "desc": "A carefully built gym website: responsive layout, readable type, accessibility and a simple workout plan builder."
+        },
+        "portfolio": {
+          "kind": "Website + AI",
+          "desc": "This site. Its look was inspired by the music I listen to: a beat generated in the browser, projects as a grid or list, experience in slides that move as you scroll, and Portuguese and English versions. It also has an AI assistant, built with LangChain and Gemini, that answers questions about my work."
+        },
+        "ajunta": {
+          "kind": "Social network",
+          "desc": "A social network for artists in Contagem, Brazil: a feed of work, profiles that double as portfolios, connections between artists and recruiters, and collaborative cultural projects. It uses AI to recommend posts and connections and to classify content, built with Go microservices, GraphQL and Clean Architecture."
+        }
+      }
+    },
+    "exp": {
+      "title": "Experience",
+      "hint": "Keep scrolling →",
+      "items": {
+        "vtreal": {
+          "tag": "01 · Current",
+          "title": "APIs, databases and deploys",
+          "bullets": [
+            "Built and refactored REST APIs, making backend services more consistent and easier to maintain.",
+            "Modeled relational databases and set up web servers and remote machines.",
+            "Deployed applications to different environments and built web interfaces.",
+            "Took part in data analysis and on-site software rollout."
+          ],
+          "name": "VT Real",
+          "role": "Full stack developer intern",
+          "when": "Oct 2025 — Nov 2026 · Remote"
+        },
+        "voogle": {
+          "tag": "02 · Freelance",
+          "title": "Custom landing page",
+          "text": "Built a custom web page for a client, meeting their specific design and functionality needs. I used React, TypeScript and TailwindCSS to create a responsive, intuitive interface, delivered on schedule.",
+          "cta": "See the project",
+          "name": "Voogle",
+          "role": "Web developer · Freelancer",
+          "when": "2024 · Belo Horizonte"
+        },
+        "awards": {
+          "tag": "03 · Awards",
+          "title": "Best project, three times",
+          "bullets": [
+            "Best Interdisciplinary Project in the 1st semester, and second best across all semesters of the program.",
+            "Best again in the 2nd semester, keeping second place overall.",
+            "Best Interdisciplinary Project in the 4th semester."
+          ],
+          "cta": "See photos and awards",
+          "name": "PUC Minas",
+          "role": "Award-winning academic projects",
+          "when": "2024 — 2026 · Belo Horizonte"
+        },
+        "degree": {
+          "tag": "04 · Degree",
+          "title": "Software Engineering",
+          "text": "A project-driven program grounded in architecture, data structures, databases and embedded systems, with a focus on testing, version control, CI/CD, agile methods and AI fundamentals.",
+          "note": "Expected graduation: Dec 2027",
+          "name": "PUC Minas",
+          "role": "Bachelor's · 6th semester",
+          "when": "Jan 2024 — Dec 2027 · Belo Horizonte"
+        },
+        "school": {
+          "tag": "05 · School",
+          "title": "Where it all started",
+          "text": "Finished high school in 2023 in Lagoa Santa. The next year, I started Software Engineering at PUC Minas.",
+          "cta": "Next step: your project?",
+          "name": "Colégio M2",
+          "role": "High school",
+          "when": "Graduated 2023 · Lagoa Santa"
+        }
+      },
+      "photoAlt": {
+        "vtreal": "Felipe Pereira",
+        "voogle": "Screenshot of the Voogle landing page",
+        "awards": "Team holding the Best Interdisciplinary Project certificate",
+        "degree": "Team on stage at PUC Minas after a presentation"
+      }
+    },
+    "about": {
+      "title": "About",
+      "hint": "Photos, awards, certificates and papers",
+      "place": "Belo Horizonte · Brazil",
+      "bio": "Software Engineering student at PUC Minas and full stack developer. I like bringing front end, back end, AI, automation and databases together into well-structured solutions.",
+      "cv": "Download résumé (PDF)",
+      "award1Tag": "Award · 1st semester",
+      "award1": "Best interdisciplinary project",
+      "award1Alt": "Project team holding the Best Interdisciplinary Project certificate at PUC Minas",
+      "award2Tag": "Award · 2nd semester",
+      "award2": "On top again",
+      "award2Alt": "Team on stage after presenting the project at PUC Minas",
+      "times": "Best project · 1st, 2nd and 4th semester",
+      "ring": "PUC MINAS · SOFTWARE ENGINEERING ·",
+      "semester": "6th",
+      "semesterLabel": "Semester · PUC Minas",
+      "stack": "Stack",
+      "languages": "PT native · EN intermediate · DE basic",
+      "certTag": "Courses",
+      "cert": "Certificates",
+      "papersTag": "Research",
+      "papers": "Papers"
+    },
+    "contact": {
+      "tag": "Contact · Projects, freelance and jobs",
+      "line1": "Let's work",
+      "line2": "together",
+      "ai": "Ask the AI",
+      "made": "Built with React + TypeScript",
+      "top": "Back to top ↑"
+    },
+    "chat": {
+      "title": "Ask about Felipe",
+      "intro": "Hi! Ask anything about Felipe: projects, experience and tech.",
+      "placeholder": "Type your question…",
+      "label": "Your question",
+      "send": "Send",
+      "you": "You",
+      "bot": "AI",
+      "typing": "Thinking…",
+      "error": "I couldn't answer right now. Try again in a few seconds.",
+      "close": "Close chat",
+      "suggestions": [
+        "What projects has he built?",
+        "Which technologies does he use?",
+        "Where does he study?"
+      ]
+    },
+    "archive": {
+      "back": "← Back to the portfolio",
+      "tag": "About · Archive",
+      "title": "Archive",
+      "sections": "Archive sections",
+      "awards": "Awards",
+      "awardsHint": "PUC Minas · Software Engineering",
+      "items": {
+        "a1": {
+          "tag": "01 · 1st semester",
+          "title": "Best software project",
+          "text": "Best Interdisciplinary Project of the first semester, and second best across all semesters of the program."
+        },
+        "a2": {
+          "tag": "02 · 2nd semester",
+          "title": "Best software project, again",
+          "text": "Recognized once more as the Best Interdisciplinary Project, now in the second semester, keeping second place across all semesters."
+        },
+        "a3": {
+          "tag": "03 · 4th semester",
+          "title": "Best project, third time",
+          "text": "Recognized as the Best Interdisciplinary Project in the fourth semester, completing a consistent track record throughout the program."
+        }
+      },
+      "certs": "Certificates",
+      "certsHint": "Courses and training",
+      "papers": "Papers",
+      "papersHint": "Research and articles",
+      "empty": "Coming soon. This part is being put together.",
+      "viewCert": "View certificate",
+      "readPaper": "Read PDF ↗",
+      "award3Alt": "Team on stage at We Make Software, the PUC Minas Software Engineering showcase of the best projects"
+    }
+  }
+}
